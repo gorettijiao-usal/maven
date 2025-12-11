@@ -25,6 +25,30 @@ public class Persona {
         this.email = email;
     }
 
+
+
+   
+    public static Persona factory(String cadena){
+        if(cadena==null){
+            throw new IllegalArgumentException("Argumento nulo");
+        }
+        String partes[]=cadena.split(",");
+        if(partes.length!=4){
+            throw new IllegalArgumentException("Argumentos inválidos");
+        }
+
+        try{
+            int edad = Integer.parseInt(partes[2]);
+            return new Persona(partes[0], partes[1], edad, partes[3]);
+
+        }catch(Exception e){
+            throw new IllegalArgumentException("Argumentos inválidos");
+        }
+
+        
+    }
+    
+
     /**
      * getter de nombre
      * @return el nombre de la persona
