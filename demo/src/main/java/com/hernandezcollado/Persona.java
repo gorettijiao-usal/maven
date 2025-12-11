@@ -11,11 +11,11 @@ public class Persona {
     private String email;
 
     /**
-     * 
-     * @param nombre
-     * @param apellidos
-     * @param edad
-     * @param email
+     * Constructor con parametros
+     * @param nombre parametro nombre
+     * @param apellidos parametro apellidos
+     * @param edad parametro edad
+     * @param email parametro email
      */
 
     public Persona(String nombre, String apellidos, int edad, String email) {
@@ -24,6 +24,11 @@ public class Persona {
         this.edad = edad;
         this.email = email;
     }
+
+    /**
+     * getter de nombre
+     * @return el nombre de la persona
+     */
 
     public String getNombre() {
         return nombre;
