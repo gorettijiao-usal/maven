@@ -1,9 +1,22 @@
 package com.hernandezcollado;
+
+/**
+ * La clase persona 
+ */
+
 public class Persona {
 
     private String nombre, apellidos;
     private int edad;
     private String email;
+
+    /**
+     * 
+     * @param nombre
+     * @param apellidos
+     * @param edad
+     * @param email
+     */
 
     public Persona(String nombre, String apellidos, int edad, String email) {
         this.nombre = nombre;
@@ -11,7 +24,7 @@ public class Persona {
         this.edad = edad;
         this.email = email;
     }
-    
+
     public String getNombre() {
         return nombre;
     }
